@@ -1,0 +1,73 @@
+name: Deploy Silsila ERP Web
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout public deployment repository
+        uses: actions/checkout@v4
+
+      - name: Checkout private Silsila ERP source
+        uses: actions/checkout@v4
+        with:
+          repository: khalaffoodstuffs-Erp/silsila-erp
+          ref: mobile/flutter-app
+          token: ${{ secrets.SOURCE_REPO_TOKEN }}
+          path: source
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Generate web platform files
+        working-directory: source/mobile
+        run: flutter create --platforms=web --org com.silsila.erp --project-name silsila .
+
+      - name: Install dependencies
+        working-directory: source/mobile
+        run: flutter pub get
+
+      - name: Analyze Flutter app
+        working-directory: source/mobile
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+
+      - name: Build production web app for GitHub Pages
+        working-directory: source/mobile
+        run: flutter build web --release --base-href "/silsila-erp-web/"
+
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site
+          cp -R source/mobile/build/web/. _site/
+          touch _site/.nojekyll
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
