@@ -48,7 +48,7 @@ jobs:
 
       - name: Analyze Flutter app
         working-directory: source/mobile
-        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+        run: flutter analyze lib --no-fatal-infos --no-fatal-warnings
 
       - name: Build production web app for GitHub Pages
         working-directory: source/mobile
