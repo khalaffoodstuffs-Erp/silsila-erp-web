@@ -1,0 +1,17 @@
+# Silsila ERP Web Preview
+
+This repository contains the GitHub Pages deployment workflow only. The actual application source remains in the private repository:
+
+- Source: https://github.com/khalaffoodstuffs-Erp/silsila-erp
+- Branch: `mobile/flutter-app`
+- Web app is built from `mobile/` and published to GitHub Pages.
+
+## One-time setup
+
+1. Create a GitHub fine-grained personal access token for the private source repository `silsila-erp`.
+2. Grant it **Contents: Read-only** access (plus repository metadata, which GitHub requires).
+3. In this repository, open **Settings → Secrets and variables → Actions → New repository secret**.
+4. Set the secret name to `SOURCE_REPO_TOKEN` and paste the token value. Never put the token in a commit or chat.
+5. Open **Actions → Deploy Silsila ERP Web → Run workflow**.
+
+The workflow checks out the private source, builds Flutter Web with the correct Pages base path, and deploys the compiled site. The private source repository is not copied into this public repository.
