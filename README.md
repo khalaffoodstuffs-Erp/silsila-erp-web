@@ -21,3 +21,6 @@ The workflow checks out the private source, builds Flutter Web with the correct 
 The dashboard now uses a responsive Arabic RTL ERP shell with a persistent desktop sidebar, mobile navigation drawer, activity switcher, structured module cards, and explicit labels for modules still under development.
 
 Dashboard update: executive overview with right-side main navigation and left-side notifications and quick access panels.
+
+
+Latest guest preview redesign: responsive three-column executive ERP dashboard with right navigation, central executive summary, and left notifications/quick actions.
