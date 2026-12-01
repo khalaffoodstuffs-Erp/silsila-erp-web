@@ -15,3 +15,7 @@ This repository contains the GitHub Pages deployment workflow only. The actual a
 5. Open **Actions → Deploy Silsila ERP Web → Run workflow**.
 
 The workflow checks out the private source, builds Flutter Web with the correct Pages base path, and deploys the compiled site. The private source repository is not copied into this public repository.
+
+## Latest interface update
+
+The dashboard now uses a responsive Arabic RTL ERP shell with a persistent desktop sidebar, mobile navigation drawer, activity switcher, structured module cards, and explicit labels for modules still under development.
