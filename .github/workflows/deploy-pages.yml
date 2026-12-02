@@ -77,3 +77,58 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+
+  build-android-apk:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout private Silsila ERP source
+        uses: actions/checkout@v4
+        with:
+          repository: khalaffoodstuffs-Erp/silsila-erp
+          ref: mobile/flutter-app
+          token: ${{ secrets.SOURCE_REPO_TOKEN }}
+          path: source
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Generate Android project files
+        working-directory: source/mobile
+        run: flutter create --platforms=android,ios,web --org com.silsila.erp --project-name silsila .
+
+      - name: Install dependencies
+        working-directory: source/mobile
+        run: flutter pub get
+
+      - name: Generate official Silsila app icons
+        working-directory: source/mobile
+        run: dart run flutter_launcher_icons
+
+      - name: Remove generated sample test
+        working-directory: source/mobile
+        run: rm -f test/widget_test.dart
+
+      - name: Analyze Flutter app
+        working-directory: source/mobile
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+
+      - name: Run Flutter tests
+        working-directory: source/mobile
+        run: flutter test
+
+      - name: Build Android APK
+        working-directory: source/mobile
+        run: flutter build apk --release
+
+      - name: Upload Android APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: silsila-android-apk
+          path: source/mobile/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 14
