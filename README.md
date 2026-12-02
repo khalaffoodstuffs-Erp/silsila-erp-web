@@ -37,6 +37,6 @@ The deployment workflow checks out the current `mobile/flutter-app` branch at bu
 
 ## Latest official sign-in and brand release
 
-- Guest/demo preview entry has been removed; the application opens the official sign-in screen.
-- The original Silsila mark is included in the sign-in and registration branding, the authenticated app header, and the browser/PWA icon.
-- This release is built from the private source branch `mobile/flutter-app` and published only after Flutter analysis and a production web build succeed.
+- The sign-in screen now includes a visible **معاينة كزائر** entry.
+- Guest mode is a read-only product tour with no live business data or write actions.
+- The guest entry and preview are built from the private source branch `mobile/flutter-app`; publication follows Flutter analysis and a production web build.
