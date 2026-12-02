@@ -43,3 +43,8 @@ The deployment workflow checks out the current `mobile/flutter-app` branch at bu
 
 
 Admin onboarding now includes a dedicated primary-admin setup notice and stronger password guidance.
+
+
+## Guest admin-style preview
+
+Guest mode now opens a responsive admin-style demo workspace with all major ERP modules and their navigation entries. Sample records and dashboard metrics are illustrative only; actions remain local to the preview and do not grant authenticated privileges or write to Supabase. The Pages workflow builds from the latest `mobile/flutter-app` source branch.
