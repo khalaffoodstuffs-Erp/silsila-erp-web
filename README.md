@@ -24,3 +24,12 @@ Dashboard update: executive overview with right-side main navigation and left-si
 
 
 Latest guest preview redesign: responsive three-column executive ERP dashboard with right navigation, central executive summary, and left notifications/quick actions.
+
+
+## Latest application source validation
+
+The private Flutter source now includes the Arabic employee directory route and the web platform entrypoint. The source workflow validates Flutter analysis, widget tests, and a production web build before the Pages workflow publishes the app.
+
+Public preview URL: https://khalaffoodstuffs-erp.github.io/silsila-erp-web/
+
+The deployment workflow checks out the current `mobile/flutter-app` branch at build time. A successful Pages workflow confirms deployment; it does not by itself certify that every ERP module is production-ready.
