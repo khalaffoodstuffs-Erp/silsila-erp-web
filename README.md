@@ -40,3 +40,6 @@ The deployment workflow checks out the current `mobile/flutter-app` branch at bu
 - The sign-in screen now includes a visible **معاينة كزائر** entry.
 - Guest mode is a read-only product tour with no live business data or write actions.
 - The guest entry and preview are built from the private source branch `mobile/flutter-app`; publication follows Flutter analysis and a production web build.
+
+
+Admin onboarding now includes a dedicated primary-admin setup notice and stronger password guidance.
