@@ -46,6 +46,10 @@ jobs:
         working-directory: source/mobile
         run: flutter pub get
 
+      - name: Generate official Silsila web icon
+        working-directory: source/mobile
+        run: dart run flutter_launcher_icons
+
       - name: Analyze Flutter app
         working-directory: source/mobile
         run: flutter analyze lib --no-fatal-infos --no-fatal-warnings
