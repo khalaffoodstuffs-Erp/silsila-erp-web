@@ -30,6 +30,13 @@ Latest guest preview redesign: responsive three-column executive ERP dashboard w
 
 The private Flutter source now includes the Arabic employee directory route and the web platform entrypoint. The source workflow validates Flutter analysis, widget tests, and a production web build before the Pages workflow publishes the app.
 
-Public preview URL: https://khalaffoodstuffs-erp.github.io/silsila-erp-web/
+Web app URL: https://khalaffoodstuffs-erp.github.io/silsila-erp-web/
 
 The deployment workflow checks out the current `mobile/flutter-app` branch at build time. A successful Pages workflow confirms deployment; it does not by itself certify that every ERP module is production-ready.
+
+
+## Latest sign-in and brand release
+
+- The former guest/demo preview route now opens the official sign-in screen.
+- The original Silsila mark is included in the sign-in and registration branding, the authenticated app header, and the browser/PWA icon.
+- This release is built from the private source branch `mobile/flutter-app` and published only after Flutter analysis and a production web build succeed.
