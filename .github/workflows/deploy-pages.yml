@@ -40,7 +40,7 @@ jobs:
 
       - name: Generate web platform files
         working-directory: source/mobile
-        run: flutter create --platforms=web --org com.silsila.erp --project-name silsila .
+        run: flutter create --platforms=android,ios,web --org com.silsila.erp --project-name silsila .
 
       - name: Install dependencies
         working-directory: source/mobile
