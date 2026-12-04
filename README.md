@@ -68,3 +68,6 @@ The Flutter source now routes every currently unfinished ERP menu item to a reus
 
 
 Latest source refinement: module-specific visual data-entry forms now expose contextual fields for sales and purchasing documents, products and barcode data, inventory, employee files, fleet and trips, finance vouchers, and customer/supplier CRM records. These forms remain preview-only and do not write to the database.
+
+
+Expanded ERP navigation includes dedicated credit and risk management, document management and electronic archive, governance and internal audit, and a reporting and analytics center. Every new menu entry opens the reusable contextual workspace with preview forms, registers, status filters, metrics, and settings; no database writes are enabled.
