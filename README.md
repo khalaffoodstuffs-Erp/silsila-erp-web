@@ -124,3 +124,8 @@ The latest source update corrected the Dart widget-list and treasury dialog synt
 
 
 <!-- CI refresh: workspace syntax repairs committed on 2026-12-04. -->
+
+
+## Latest source refresh
+
+The deployment workflow checks out the Flutter application from `khalaffoodstuffs-Erp/silsila-erp` on `mobile/flutter-app`. Latest UI refinement: official Silsila branding is now used in the guest workspace header and navigation (`dae508306e717074380a0e6f499a84ad7fe8941f`).
