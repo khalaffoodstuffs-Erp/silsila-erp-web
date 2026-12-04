@@ -50,3 +50,8 @@ Admin onboarding now includes a dedicated primary-admin setup notice and stronge
 Guest mode now opens a responsive admin-style demo workspace with all major ERP modules and their navigation entries. Sample records and dashboard metrics are illustrative only; actions remain local to the preview and do not grant authenticated privileges or write to Supabase. The Pages workflow builds from the latest `mobile/flutter-app` source branch.
 
 Navigation fix: desktop sidebar selection keeps the guest workspace open; mobile selections close the drawer without exiting guest mode.
+
+
+## Admin workspace routing fix (2026-12-04)
+
+Platform administrators with no activity membership are now sent to the activity selector and can create their first workspace. Once the activity is created, the ERP workspace opens with its navigation menu. A single existing membership is selected automatically for platform admins as well.
