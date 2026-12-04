@@ -60,3 +60,8 @@ Platform administrators with no activity membership are now sent to the activity
 ## Policies Center preview (2026-12-04)
 
 The private Flutter source now includes a full Arabic RTL Policies Center with 12 policy domains: general, accounting, finance, purchasing, sales, inventory, coding and numbering, visual identity, HR, logistics, permissions and approvals, and notifications/integrations. The coding section includes inheritance controls, generated-code previews, and per-entity editable prefixes, digit lengths, and parent-inheritance switches for master data and transaction documents. All controls are local preview state only; no policy is written to Supabase or applied to operational transactions until the owner approves the design and requests database integration.
+
+
+## ERP visual workspaces update
+
+The Flutter source now routes every currently unfinished ERP menu item to a reusable, responsive Arabic RTL module workspace with overview metrics, a searchable register, status filters, local draft forms, analytics previews, and module settings. The workspace is intentionally design-only: sample records and edits remain in local screen state and are not written to Supabase. The existing operational screens remain connected as before.
