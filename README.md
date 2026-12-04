@@ -85,3 +85,6 @@ Further module expansion adds branch and territory management, customer price li
 ## Dedicated invoice editor preview
 
 The private Flutter source now includes dedicated sales and purchase invoice preview screens with editable line items, unit quantities, unit prices, discount and VAT calculations, document status preview, and print-preview layout. All edits are local demonstration state only; no invoice is posted to Supabase until database integration is explicitly approved.
+
+
+Deployment trigger: invoice editor numeric calculation compatibility refinement from the current private source branch.
