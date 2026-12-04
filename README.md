@@ -74,3 +74,6 @@ Expanded ERP navigation includes dedicated credit and risk management, document 
 
 
 New visual workflow capabilities in the module workspace: open record details, inspect illustrative document line items and totals, preview print actions, and move local demo records through draft, review, approval, and posting states. Sample records can retain preview-only status overrides during the current screen session. No real accounting, stock, or database transaction is generated.
+
+
+The latest module detail dialog has balanced Dart syntax and includes document lines, illustrative totals, status display, and preview-only workflow actions. This remains a visual prototype pending Flutter CI and web deployment verification.
