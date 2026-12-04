@@ -111,3 +111,8 @@ Added a dedicated RTL HR workspace for employee directory, attendance status, sa
 ## Executive dashboard visual refinement
 
 The latest Flutter source revision adds a richer responsive executive dashboard section with operational readiness indicators for documents, inventory, customer accounts and distribution. It clearly distinguishes unconfigured operational data from live metrics and avoids presenting fabricated balances. Navigation now also recognizes the dedicated inventory, customer-credit, supplier, treasury and HR preview routes as active destinations. Source revision: b974ab0770854f0f2207e4cd529d90c3a00a106c.
+
+
+## Crystal Galaxy interface direction
+
+The latest Flutter source introduces a Crystal Galaxy visual direction for the Silsila ERP shell: deep-space violet gradients in the application bar and navigation, luminous orange accents, softly tinted lavender workspace canvas, translucent crystal-style module surfaces, refined borders and layered glow shadows. The executive dashboard hero and module cards are updated while keeping the Arabic RTL layout and existing navigation behavior. Source commits: d4f4b1e6d3e82fa4b456aa43d3486f848bd9e6fe and aefa4dd671c1e5605c88c0c96d737385ca9104c8.
