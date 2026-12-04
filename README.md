@@ -71,3 +71,6 @@ Latest source refinement: module-specific visual data-entry forms now expose con
 
 
 Expanded ERP navigation includes dedicated credit and risk management, document management and electronic archive, governance and internal audit, and a reporting and analytics center. Every new menu entry opens the reusable contextual workspace with preview forms, registers, status filters, metrics, and settings; no database writes are enabled.
+
+
+New visual workflow capabilities in the module workspace: open record details, inspect illustrative document line items and totals, preview print actions, and move local demo records through draft, review, approval, and posting states. Sample records can retain preview-only status overrides during the current screen session. No real accounting, stock, or database transaction is generated.
