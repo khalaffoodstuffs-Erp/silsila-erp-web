@@ -65,3 +65,6 @@ The private Flutter source now includes a full Arabic RTL Policies Center with 1
 ## ERP visual workspaces update
 
 The Flutter source now routes every currently unfinished ERP menu item to a reusable, responsive Arabic RTL module workspace with overview metrics, a searchable register, status filters, local draft forms, analytics previews, and module settings. The workspace is intentionally design-only: sample records and edits remain in local screen state and are not written to Supabase. The existing operational screens remain connected as before.
+
+
+Latest source refinement: module-specific visual data-entry forms now expose contextual fields for sales and purchasing documents, products and barcode data, inventory, employee files, fleet and trips, finance vouchers, and customer/supplier CRM records. These forms remain preview-only and do not write to the database.
