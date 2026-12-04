@@ -106,3 +106,8 @@ The Flutter source now includes dedicated RTL workspaces for customer credit/CRM
 ## Human resources preview workspace
 
 Added a dedicated RTL HR workspace for employee directory, attendance status, salary summaries, leave requests and local employee creation. It is demonstration-only and does not persist HR data.
+
+
+## Executive dashboard visual refinement
+
+The latest Flutter source revision adds a richer responsive executive dashboard section with operational readiness indicators for documents, inventory, customer accounts and distribution. It clearly distinguishes unconfigured operational data from live metrics and avoids presenting fabricated balances. Navigation now also recognizes the dedicated inventory, customer-credit, supplier, treasury and HR preview routes as active destinations. Source revision: b974ab0770854f0f2207e4cd529d90c3a00a106c.
