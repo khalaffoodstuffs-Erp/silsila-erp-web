@@ -55,3 +55,8 @@ Navigation fix: desktop sidebar selection keeps the guest workspace open; mobile
 ## Admin workspace routing fix (2026-12-04)
 
 Platform administrators with no activity membership are now sent to the activity selector and can create their first workspace. Once the activity is created, the ERP workspace opens with its navigation menu. A single existing membership is selected automatically for platform admins as well.
+
+
+## Policies Center preview (2026-12-04)
+
+The private Flutter source now includes a full Arabic RTL Policies Center with 12 policy domains: general, accounting, finance, purchasing, sales, inventory, coding and numbering, visual identity, HR, logistics, permissions and approvals, and notifications/integrations. The coding section includes inheritance controls and generated-code previews. All controls are local preview state only; no policy is written to Supabase or applied to operational transactions until the owner approves the design and requests database integration.
