@@ -121,3 +121,6 @@ The latest Flutter source introduces a Crystal Galaxy visual direction for the S
 ## Workspace syntax repair
 
 The latest source update corrected the Dart widget-list and treasury dialog syntax in the HR, inventory, customer/supplier, and treasury preview workspaces. The source CI workflow is being rechecked before this Pages deployment is considered verified.
+
+
+<!-- CI refresh: workspace syntax repairs committed on 2026-12-04. -->
