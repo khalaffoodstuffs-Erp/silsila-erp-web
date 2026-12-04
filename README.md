@@ -88,3 +88,8 @@ The private Flutter source now includes dedicated sales and purchase invoice pre
 
 
 Deployment trigger: invoice editor numeric calculation compatibility refinement from the current private source branch.
+
+
+## Inventory management preview workspace
+
+A dedicated RTL inventory design workspace is available in the Flutter source: inventory KPIs, low-stock alerts, searchable EAN/barcode catalog, item creation and local editing, stock receipt/issue/transfer/return/adjustment dialogs, warehouse selection, movement history, and stock-count session preview. All inventory changes are in-memory demonstration state and are not persisted to Supabase.
