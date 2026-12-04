@@ -93,3 +93,6 @@ Deployment trigger: invoice editor numeric calculation compatibility refinement 
 ## Inventory management preview workspace
 
 A dedicated RTL inventory design workspace is available in the Flutter source: inventory KPIs, low-stock alerts, searchable EAN/barcode catalog, item creation and local editing, stock receipt/issue/transfer/return/adjustment dialogs, warehouse selection, movement history, and stock-count session preview. All inventory changes are in-memory demonstration state and are not persisted to Supabase.
+
+
+Inventory workspace source revision: f70bb0ad5fd3e5364d7515639a26ee386280cfb8.
