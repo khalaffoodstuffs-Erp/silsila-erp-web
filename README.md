@@ -116,3 +116,8 @@ The latest Flutter source revision adds a richer responsive executive dashboard 
 ## Crystal Galaxy interface direction
 
 The latest Flutter source introduces a Crystal Galaxy visual direction for the Silsila ERP shell: deep-space violet gradients in the application bar and navigation, luminous orange accents, softly tinted lavender workspace canvas, translucent crystal-style module surfaces, refined borders and layered glow shadows. The executive dashboard hero and module cards are updated while keeping the Arabic RTL layout and existing navigation behavior. Source commits: d4f4b1e6d3e82fa4b456aa43d3486f848bd9e6fe and aefa4dd671c1e5605c88c0c96d737385ca9104c8.
+
+
+## Workspace syntax repair
+
+The latest source update corrected the Dart widget-list and treasury dialog syntax in the HR, inventory, customer/supplier, and treasury preview workspaces. The source CI workflow is being rechecked before this Pages deployment is considered verified.
