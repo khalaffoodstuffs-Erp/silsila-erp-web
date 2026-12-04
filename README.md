@@ -101,3 +101,8 @@ Inventory workspace source revision: f70bb0ad5fd3e5364d7515639a26ee386280cfb8.
 ## Customer, supplier and treasury preview workspaces
 
 The Flutter source now includes dedicated RTL workspaces for customer credit/CRM and supplier relationships, including searchable party directories, credit limits, aging summaries, account statement previews and local receipt/payment vouchers. A treasury and banks dashboard includes cash/bank balances, receipt/payment/transfer preview dialogs and a local movement list. These are demonstration-only in-memory screens and do not write to Supabase.
+
+
+## Human resources preview workspace
+
+Added a dedicated RTL HR workspace for employee directory, attendance status, salary summaries, leave requests and local employee creation. It is demonstration-only and does not persist HR data.
