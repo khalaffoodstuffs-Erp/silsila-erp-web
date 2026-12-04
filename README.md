@@ -80,3 +80,8 @@ The latest module detail dialog has balanced Dart syntax and includes document l
 
 
 Further module expansion adds branch and territory management, customer price lists and trade promotions, batch/expiry and quality controls, fleet maintenance and fuel, treasury and bank reconciliation, Egyptian VAT/e-invoice workspaces, and budgets/cost centers. All newly added menu entries open the shared Arabic RTL visual workspace. Each workspace now has overview, records, workflow, analytics, audit trail, and settings tabs.
+
+
+## Dedicated invoice editor preview
+
+The private Flutter source now includes dedicated sales and purchase invoice preview screens with editable line items, unit quantities, unit prices, discount and VAT calculations, document status preview, and print-preview layout. All edits are local demonstration state only; no invoice is posted to Supabase until database integration is explicitly approved.
