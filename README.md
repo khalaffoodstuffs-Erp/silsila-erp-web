@@ -138,3 +138,8 @@ Module workspace refinement: `52b4ff44ece3cf23bf199d651802e6072a3e0be1`.
 
 
 Module-specific demo records: `71e1eb6d1e2b427107350476ace2bca46cc3d958`.
+
+
+## Source refresh — 2026-12-06
+
+The Pages deployment is being refreshed from the latest private `mobile/flutter-app` branch. This includes the current guest admin-style preview and recent web-session recovery refinements. Guest actions remain demonstration-only and do not grant platform-admin authorization or write operational data.
