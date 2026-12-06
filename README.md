@@ -143,3 +143,6 @@ Module-specific demo records: `71e1eb6d1e2b427107350476ace2bca46cc3d958`.
 ## Source refresh — 2026-12-06
 
 The Pages deployment is being refreshed from the latest private `mobile/flutter-app` branch. This includes the current guest admin-style preview and recent web-session recovery refinements. Guest actions remain demonstration-only and do not grant platform-admin authorization or write operational data.
+
+
+Latest source fixes: repaired the executive dashboard widget syntax and module workspace metric column references on 2026-12-06. This deployment run validates the corrected source branch before publishing.
