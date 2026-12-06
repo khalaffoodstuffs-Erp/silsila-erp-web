@@ -151,3 +151,6 @@ Latest source fixes: repaired the executive dashboard widget syntax and module w
 ## Complete guest navigation parity — 2026-12-06
 
 Guest preview navigation now mirrors all 23 admin ERP menu modules plus the platform overview (24 areas total), including branches and territories, commercial pricing, quality and expiry, fleet maintenance, treasury, Egyptian tax/e-invoicing, budgets, credit risk, document archive, governance/audit, and reporting. The guest-preview widget test now asserts the expanded module count and key specialist modules. All guest workspaces remain isolated local demonstration state.
+
+
+Guest module parity source commit: `2be2ea05da23e77fdb587a8d90111fdca62e1553`. This release candidate contains the full 24-area guest navigation and expanded preview navigation tests. Publish only after the Flutter analysis and web build steps pass.
