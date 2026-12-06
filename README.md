@@ -146,3 +146,8 @@ The Pages deployment is being refreshed from the latest private `mobile/flutter-
 
 
 Latest source fixes: repaired the executive dashboard widget syntax and module workspace metric column references on 2026-12-06. This deployment run validates the corrected source branch before publishing.
+
+
+## Complete guest navigation parity — 2026-12-06
+
+Guest preview navigation now mirrors all 23 admin ERP menu modules plus the platform overview (24 areas total), including branches and territories, commercial pricing, quality and expiry, fleet maintenance, treasury, Egyptian tax/e-invoicing, budgets, credit risk, document archive, governance/audit, and reporting. The guest-preview widget test now asserts the expanded module count and key specialist modules. All guest workspaces remain isolated local demonstration state.
