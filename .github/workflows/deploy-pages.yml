@@ -54,6 +54,10 @@ jobs:
         working-directory: source/mobile
         run: flutter analyze lib --no-fatal-infos --no-fatal-warnings
 
+      - name: Run Flutter tests before publishing
+        working-directory: source/mobile
+        run: flutter test
+
       - name: Build production web app for GitHub Pages
         working-directory: source/mobile
         run: flutter build web --release --base-href "/silsila-erp-web/"
