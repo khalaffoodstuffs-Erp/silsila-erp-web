@@ -154,3 +154,7 @@ Guest preview navigation now mirrors all 23 admin ERP menu modules plus the plat
 
 
 Guest module parity source commit: `2be2ea05da23e77fdb587a8d90111fdca62e1553`. This release candidate contains the full 24-area guest navigation and expanded preview navigation tests. Publish only after the Flutter analysis and web build steps pass.
+
+## Release quality gate
+
+GitHub Pages publishing runs Flutter static analysis, the Flutter test suite, and the production Web build before deployment. Android APK generation and its test suite run in a parallel job; a failed test blocks the corresponding artifact.
