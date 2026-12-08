@@ -160,3 +160,5 @@ Guest module parity source commit: `2be2ea05da23e77fdb587a8d90111fdca62e1553`. T
 GitHub Pages publishing runs Flutter static analysis, the Flutter test suite (excluding only the generated starter sample), and the production Web build before deployment. Android APK generation and its test suite run in a parallel job; a failed test blocks the corresponding artifact.
 
 Latest release gate refresh: the guest-navigation widget test now scrolls through the lazily built sidebar entries before validating the full module set.
+
+Guest navigation test refinement: the maintained widget test now targets the keyed guest sidebar directly and traverses its lazy module list before asserting navigation parity.
