@@ -162,3 +162,5 @@ GitHub Pages publishing runs Flutter static analysis, the Flutter test suite (ex
 Latest release gate refresh: the guest-navigation widget test now scrolls through the lazily built sidebar entries before validating the full module set.
 
 Guest navigation test refinement: the maintained widget test now targets the keyed guest sidebar directly and traverses its lazy module list before asserting navigation parity.
+
+Guest sidebar test now scrolls back to the first navigation groups before opening the inventory workspace, covering both directions of the menu.
