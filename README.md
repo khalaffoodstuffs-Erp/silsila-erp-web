@@ -186,3 +186,7 @@ This deployment is a fresh validation request for the latest private `mobile/flu
 The date validator implementation was consolidated to a single top-level helper and its duplicate trailing fragment was removed. The latest source head is `6b71e92805dbd679c2a465d01290a038b635de1b`; this commit supersedes the failed validation attempt against the preceding intermediate source revision.
 
 Run Flutter analysis and the full test suite again before creating any replacement Web or Android artifacts.
+
+## General Settings navigation update — 2026-12-10
+
+The private Flutter source branch `mobile/flutter-app` now places **إعدادات عامة** first in the main navigation. Under **بيانات أساسية**, the order is: **لوحة التحكم، بيانات الشركة، بيانات الفروع، بيانات جغرافية، المناطق والمدن، خطوط السير، مناطق التغطية، مناطق العملاء، بيانات الأنشطة**. The standalone dashboard shortcut and duplicate branch/geography menu entries were removed from their previous groups. This deployment is built from the latest private source branch and must pass Flutter analysis, tests, and the production Web build before GitHub Pages is updated.
