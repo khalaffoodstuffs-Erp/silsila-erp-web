@@ -169,3 +169,14 @@ Guest sidebar test now scrolls back to the first navigation groups before openin
 ## Validation refresh (2026-12-10)
 
 The source branch received a lifecycle fix for preview form controllers so dialog teardown completes before disposal. This commit triggers a fresh end-to-end Flutter analysis, widget-test, Web release, Android APK, and GitHub Pages validation against the current private source branch.
+
+
+## Fixed-assets workflow and input validation — 2026-12-10
+
+The private Flutter source now routes **اقتناء أصل** and **صيانة ونقل الأصول** to the activity-scoped fixed-assets register, preserving owner-only write access. The existing register supports adding/editing acquisition data, asset status and location; it does not yet provide a separate maintenance-event or asset-transfer ledger.
+
+Fixed-asset form validation now rejects negative acquisition/salvage values, requires a positive useful life for straight-line depreciation, and validates actual calendar dates in strict `YYYY-MM-DD` format. A dedicated test file covers valid leap dates and malformed/impossible dates.
+
+Source commits: `3d8e899faef4a90e57d467b68e3a7019f3cb8c5d`, `575a7a6121b8a6445642611fe6211180e87b55c5`, `d31743924cd3cee8483578b67b2d255ede4f3779`, `5c166426557fa12ed6eb51f17e363a5699f06710`.
+
+This deployment is a fresh validation request for the latest private `mobile/flutter-app` branch. Publish only if Flutter analysis, all tests, Web release build, and Android APK build pass.
