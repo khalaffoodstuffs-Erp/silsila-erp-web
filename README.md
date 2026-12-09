@@ -164,3 +164,8 @@ Latest release gate refresh: the guest-navigation widget test now scrolls throug
 Guest navigation test refinement: the maintained widget test now targets the keyed guest sidebar directly and traverses its lazy module list before asserting navigation parity.
 
 Guest sidebar test now scrolls back to the first navigation groups before opening the inventory workspace, covering both directions of the menu.
+
+
+## Validation refresh (2026-12-10)
+
+The source branch received a lifecycle fix for preview form controllers so dialog teardown completes before disposal. This commit triggers a fresh end-to-end Flutter analysis, widget-test, Web release, Android APK, and GitHub Pages validation against the current private source branch.
