@@ -180,3 +180,9 @@ Fixed-asset form validation now rejects negative acquisition/salvage values, req
 Source commits: `3d8e899faef4a90e57d467b68e3a7019f3cb8c5d`, `575a7a6121b8a6445642611fe6211180e87b55c5`, `d31743924cd3cee8483578b67b2d255ede4f3779`, `5c166426557fa12ed6eb51f17e363a5699f06710`.
 
 This deployment is a fresh validation request for the latest private `mobile/flutter-app` branch. Publish only if Flutter analysis, all tests, Web release build, and Android APK build pass.
+
+## Follow-up source correction — 2026-12-10
+
+The date validator implementation was consolidated to a single top-level helper and its duplicate trailing fragment was removed. The latest source head is `6b71e92805dbd679c2a465d01290a038b635de1b`; this commit supersedes the failed validation attempt against the preceding intermediate source revision.
+
+Run Flutter analysis and the full test suite again before creating any replacement Web or Android artifacts.
