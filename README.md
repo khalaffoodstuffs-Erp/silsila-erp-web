@@ -199,3 +199,5 @@ The private Flutter source branch `mobile/flutter-app` now places **إعدادا
 
 
 Latest source update: activity policy settings now load from and save to Supabase per activity.
+
+Source update: activity policy entry points and geographic relationships have been completed.
