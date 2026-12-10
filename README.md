@@ -228,3 +228,11 @@ The fixed-asset register projection now also loads `salvage_value`, `depreciatio
 Latest source commits: `d7729b08d2a59bd689db10b1c89dce4b4298555d`, `dcb5d6f6d61320daae6a647d5a393a44a88418d6`.
 
 Run Flutter analysis, tests, Web release build, and Android APK build against the latest private branch before publishing.
+
+## Per-asset audit history — 2026-12-10
+
+The fixed-assets register now provides a read-only history sheet per asset, backed by existing `audit_events` records. It displays creation/update operations, timestamps, and changed fields. The asset editor now loads all existing depreciation and notes fields, so editing an asset no longer leaves those fields blank because they were omitted from the read projection.
+
+Latest source commits: `981c2431ed8a2e7e672d56b04c691b88a5cd2253`, `ab2675ab26bb0957f4647ebc6ce3b551436d33d9`.
+
+Validate the latest branch with Flutter analyze, the full Flutter test suite, production Web build, and Android APK build.
