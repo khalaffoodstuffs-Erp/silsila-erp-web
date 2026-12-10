@@ -218,3 +218,13 @@ The activity-scoped fixed-assets register now includes status filters for all, a
 Automated tests cover the status counts and acquisition-cost aggregation in addition to strict date validation. Source commits: `26294cf1bc1c5d764c7dbb7df0ae9fa9b746a629`, `de7a80585ccc66c8e7f8aa7d56d57f6312f5642a`.
 
 Re-run Flutter analysis, all tests, production Web build, and Android APK build against the latest private source branch before treating this change as released.
+
+## Fixed-asset audit trail and complete edit projection — 2026-12-10
+
+Fixed-asset creation and update now attempt to write an `audit_events` record with the activity, authenticated actor, asset ID, operation, and a compact set of changed fields. If the audit insert is rejected, the asset save remains successful and the user receives a warning rather than a false success message.
+
+The fixed-asset register projection now also loads `salvage_value`, `depreciation_method`, and `notes`, ensuring those existing values are populated when an asset is edited. The database already has `audit_events` with activity/actor/entity/action/details fields and an actor-or-owner SELECT policy plus actor INSERT policy; no schema migration was added.
+
+Latest source commits: `d7729b08d2a59bd689db10b1c89dce4b4298555d`, `dcb5d6f6d61320daae6a647d5a393a44a88418d6`.
+
+Run Flutter analysis, tests, Web release build, and Android APK build against the latest private branch before publishing.
