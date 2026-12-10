@@ -244,3 +244,11 @@ The cash/bank workspace no longer uses hard-coded demo balances or sample transa
 Unit tests cover debit-normal, credit-normal, and malformed/missing journal amounts. Source commits: `deff3bb2e1b6f24c6825bdf544a3909c43c40de5`, `057247d78666140b30e72ab9bcbcba62684470ed`, `34cb2560d70bef33cd59302707534735ccd0d921`, `6e5377b920791234e02b37146dce1662754073c6`.
 
 Run Flutter analysis, the full test suite, Web release build, and Android APK build against the latest private source branch before publishing.
+
+## Treasury routing and guest isolation follow-up — 2026-12-10
+
+All authenticated treasury entry points now pass the selected activity ID and owner-management flag into the live-data treasury workspace. Guest exploration intentionally stays inside the demo workspace and does not fabricate an activity ID or access live financial records. A duplicate customer-area switch case was removed so the geographic master-data route remains the single owner of that label.
+
+Source commits: `5be80c45dfc83e144de6f85aac810e38069d28c1`, `5e54415fa927030a40fbd755c8e678c4f2a68686`.
+
+Validate latest Flutter analysis, full tests, Web build, and Android APK before release.
