@@ -196,3 +196,6 @@ The private Flutter source branch `mobile/flutter-app` now places **إعدادا
 - Geographic master data is centralized under **إعدادات عامة → بيانات أساسية**; the duplicate customer-area shortcut was removed from the CRM menu.
 - Switching activities resets the sidebar expansion to **إعدادات عامة**, matching the first primary menu.
 - Deployment always builds the latest `mobile/flutter-app` source branch after Flutter analysis and tests.
+
+
+Latest source update: activity policy settings now load from and save to Supabase per activity.
