@@ -190,3 +190,9 @@ Run Flutter analysis and the full test suite again before creating any replaceme
 ## General Settings navigation update — 2026-12-10
 
 The private Flutter source branch `mobile/flutter-app` now places **إعدادات عامة** first in the main navigation. Under **بيانات أساسية**, the order is: **لوحة التحكم، بيانات الشركة، بيانات الفروع، بيانات جغرافية، المناطق والمدن، خطوط السير، مناطق التغطية، مناطق العملاء، بيانات الأنشطة**. The standalone dashboard shortcut and duplicate branch/geography menu entries were removed from their previous groups. This deployment is built from the latest private source branch and must pass Flutter analysis, tests, and the production Web build before GitHub Pages is updated.
+
+## General settings navigation cleanup (2026-12-10)
+
+- Geographic master data is centralized under **إعدادات عامة → بيانات أساسية**; the duplicate customer-area shortcut was removed from the CRM menu.
+- Switching activities resets the sidebar expansion to **إعدادات عامة**, matching the first primary menu.
+- Deployment always builds the latest `mobile/flutter-app` source branch after Flutter analysis and tests.
