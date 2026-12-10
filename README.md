@@ -209,3 +209,12 @@ The company, branch, geography, route and coverage-area registers now handle fai
 ## Inventory screen hardening — 2026-12-10
 
 The live inventory screen now safely ignores reload attempts after disposal and independently checks owner permissions inside stock-write handlers, rather than relying only on hiding action controls. Source commit: 84b8cab10a6366904022f932d5a4d27d951e24ed.
+
+
+## Fixed-assets register improvements — 2026-12-10
+
+The activity-scoped fixed-assets register now includes status filters for all, active, maintenance, and disposed assets, plus live counts for each status and a total acquisition-cost indicator. The total is an aggregate of recorded acquisition costs, not a depreciation or net-book-value calculation.
+
+Automated tests cover the status counts and acquisition-cost aggregation in addition to strict date validation. Source commits: `26294cf1bc1c5d764c7dbb7df0ae9fa9b746a629`, `de7a80585ccc66c8e7f8aa7d56d57f6312f5642a`.
+
+Re-run Flutter analysis, all tests, production Web build, and Android APK build against the latest private source branch before treating this change as released.
