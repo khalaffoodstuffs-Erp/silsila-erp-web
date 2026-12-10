@@ -201,3 +201,7 @@ The private Flutter source branch `mobile/flutter-app` now places **إعدادا
 Latest source update: activity policy settings now load from and save to Supabase per activity.
 
 Source update: activity policy entry points and geographic relationships have been completed.
+
+## Master data form reliability — 2026-12-10
+
+The company, branch, geography, route and coverage-area registers now handle failed related-list lookups with an Arabic error message instead of allowing an uncaught dialog exception. The asynchronous register reload also exits safely if its screen has already been disposed. Source commit: 455962b01cbc173422095ec341544b6f6f2e082a.
