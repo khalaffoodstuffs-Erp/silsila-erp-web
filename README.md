@@ -236,3 +236,11 @@ The fixed-assets register now provides a read-only history sheet per asset, back
 Latest source commits: `981c2431ed8a2e7e672d56b04c691b88a5cd2253`, `ab2675ab26bb0957f4647ebc6ce3b551436d33d9`.
 
 Validate the latest branch with Flutter analyze, the full Flutter test suite, production Web build, and Android APK build.
+
+## Treasury module connected to live accounting data — 2026-12-10
+
+The cash/bank workspace no longer uses hard-coded demo balances or sample transactions. It now loads active cash and bank accounts from the activity's asset accounts in `finance_accounts`, computes signed balances from posted `finance_journal_lines` using each account's normal balance, and lists recent posted movements. It links to the existing real journal-entry workflow and general ledger. The dashboard explicitly warns that figures exclude unrecorded opening balances and unposted movements.
+
+Unit tests cover debit-normal, credit-normal, and malformed/missing journal amounts. Source commits: `deff3bb2e1b6f24c6825bdf544a3909c43c40de5`, `057247d78666140b30e72ab9bcbcba62684470ed`, `34cb2560d70bef33cd59302707534735ccd0d921`, `6e5377b920791234e02b37146dce1662754073c6`.
+
+Run Flutter analysis, the full test suite, Web release build, and Android APK build against the latest private source branch before publishing.
