@@ -205,3 +205,7 @@ Source update: activity policy entry points and geographic relationships have be
 ## Master data form reliability — 2026-12-10
 
 The company, branch, geography, route and coverage-area registers now handle failed related-list lookups with an Arabic error message instead of allowing an uncaught dialog exception. The asynchronous register reload also exits safely if its screen has already been disposed. Source commit: 455962b01cbc173422095ec341544b6f6f2e082a.
+
+## Inventory screen hardening — 2026-12-10
+
+The live inventory screen now safely ignores reload attempts after disposal and independently checks owner permissions inside stock-write handlers, rather than relying only on hiding action controls. Source commit: 84b8cab10a6366904022f932d5a4d27d951e24ed.
